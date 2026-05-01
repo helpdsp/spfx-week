@@ -1,0 +1,23 @@
+<svg width="2048" height="2048" viewBox="0 0 2048 2048" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="2048" height="2048" fill="black"/>
+  <g stroke="#FF1E2D" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer shape -->
+    <polyline points="609,368 1024,128 1439,368 1439,848 1024,1088 609,848 609,368"/>
+
+    <!-- Inner connecting lines -->
+    <line x1="709" y1="610" x2="1024" y2="128"/>
+    <line x1="709" y1="610" x2="1300" y2="452"/>
+    <line x1="709" y1="610" x2="1172" y2="820"/>
+    <line x1="709" y1="610" x2="1024" y2="1088"/>
+    <line x1="709" y1="610" x2="609" y2="368"/>
+
+    <line x1="1300" y1="452" x2="1024" y2="128"/>
+    <line x1="1300" y1="452" x2="1439" y2="368"/>
+    <line x1="1300" y1="452" x2="1172" y2="820"/>
+
+    <line x1="1172" y1="820" x2="1439" y2="848"/>
+    <line x1="1172" y1="820" x2="1024" y2="1088"/>
+
+    <line x1="609" y1="848" x2="709" y2="610"/>
+  </g>
+</svg>
